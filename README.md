@@ -2,11 +2,13 @@
 
 # Merhaba, ben Sefa Yılmaz 👋
 
-**Biyoinformatik · Hesaplamalı Biyoloji · İnteraktif Bilimsel Web Araçları**  
-*Bioinformatics · Computational Biology · Interactive Scientific Web Tools*
+**Biyoinformatik · Hesaplamalı Biyoloji · İnteraktif Bilimsel Web Stüdyoları**  
+*Bioinformatics · Computational Biology · Interactive Scientific Web Studios*
 
-[![RiboTrafik Live](https://img.shields.io/badge/Canl%C4%B1_Uygulama-RiboTrafik-0E7C7B?style=for-the-badge)](https://sefayilmaz-bio.github.io/ribotrafik/)
-[![Hemositometre Live](https://img.shields.io/badge/Canl%C4%B1_Uygulama-Hemositometre-2563EB?style=for-the-badge)](https://hemositometre-sayim.streamlit.app/)
+[![Bioinformatics Suite](https://img.shields.io/badge/Canl%C4%B1_Uygulamalar-8_Biyoinformatik_Arac%C4%B1-0E7C7B?style=for-the-badge)](https://github.com/sefayilmaz-bio?tab=repositories)
+[![RiboTrafik](https://img.shields.io/badge/Öne_Çıkan-RiboTrafik-1D4ED8?style=for-the-badge)](https://sefayilmaz-bio.github.io/ribotrafik/)
+[![FazKondensat](https://img.shields.io/badge/LLPS-FazKondensat-5B21B6?style=for-the-badge)](https://sefayilmaz-bio.github.io/fazkondensat/)
+[![NonB-Radar](https://img.shields.io/badge/DNA_Topolojisi-NonB--Radar-D97706?style=for-the-badge)](https://sefayilmaz-bio.github.io/nonbdna/)
 
 </div>
 
@@ -14,40 +16,50 @@
 
 ### 🧬 Hakkımda / About Me
 
-Biyolojik süreçleri ve laboratuvar iş akışlarını daha anlaşılır, ölçülebilir ve erişilebilir hale getiren **açık kaynaklı biyoinformatik araçları** ve **interaktif biyofizik simülasyonları** geliştiriyorum.
+Biyoinformatik, moleküler biyofizik ve laboratuvar görüntü analizi alanlarında **tarayıcıdan kurulumsuz çalıştırılabilen, gerçek biyofiziksel ve algoritmik motorlara sahip açık kaynaklı bilimsel web araçları** geliştiriyorum.
 
-I build open-source **bioinformatics tools**, **wet-lab image analysis workflows**, and **interactive biophysical simulations** directly accessible in the browser.
-
-- 🔬 **Odak Alanları / Focus:** mRNA çevrim kinetiği (TASEP & ribozom profilleme), dizi analizi (Sentral Dogma), mikroskopi görüntü işleme ve kurulumsuz bilimsel web arayüzleri.
-- 🌐 **Yaklaşım / Approach:** Karmaşık biyolojik modelleri görselleştirilebilir, deney yapılabilir ve paylaşılabilir araçlara dönüştürmek.
+I build open-source **bioinformatics tools**, **computational biophysics simulators**, and **wet-lab image analysis workflows** — turning complex biological models into interactive, zero-install web instruments.
 
 ---
 
-### 🚀 Öne Çıkan Projeler / Featured Projects
+### 🔬 İnteraktif Biyoinformatik Stüdyoları / Interactive Bioinformatics Suite
 
-| Proje / Project | Konu / Focus | Teknoloji | Bağlantılar / Links |
+| Proje / Project | Bilimsel Alan / Domain | Temel Algoritma & Biyofizik | Canlı Demo & Kod |
 | :--- | :--- | :--- | :--- |
-| **[RiboTrafik](https://github.com/sefayilmaz-bio/ribotrafik)** | Homojen olmayan TASEP motoruyla canlı **mRNA ribozom trafiği**, dizom çarpışması (RQC) ve `+30 aa` eş-çevrimsel katlanma penceresi optimizasyonu | `JavaScript` `HTML5 Canvas` `CSS3` | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/ribotrafik/) · [📂 Kod](https://github.com/sefayilmaz-bio/ribotrafik) |
-| **[Hemositometre Analizörü](https://github.com/sefayilmaz-bio/hemositometre-analizoru)** | Thoma ve Neubauer lamı için bilgisayarlı görü tabanlı otomatik hücre sayım ve konsantrasyon hesaplama aracı | `Python` `OpenCV` `Streamlit` | [🌐 Canlı Demo](https://hemositometre-sayim.streamlit.app/) · [📂 Kod](https://github.com/sefayilmaz-bio/hemositometre-analizoru) |
-| **[Sentral Dogma Aracı](https://github.com/sefayilmaz-bio/sentral-dogma-araci)** | DNA dizilimlerini transkripsiyon ve translasyon adımlarıyla RNA ve proteine dönüştüren temel biyoinformatik aracı | `Python` | [📂 Kod](https://github.com/sefayilmaz-bio/sentral-dogma-araci) |
+| **[RiboTrafik](https://github.com/sefayilmaz-bio/ribotrafik)** | Translasyon Kinetiği & Ribo-Seq | Inhomogeneous **TASEP** (`L = 10`), dizom çarpışması (RQC), tünel `+Q`/PP sürtünmesi ve `+30 aa` katlanma penceresi optimizasyonu | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/ribotrafik/) · [📂 Kod](https://github.com/sefayilmaz-bio/ribotrafik) |
+| **[FazKondensat](https://github.com/sefayilmaz-bio/fazkondensat)** | Düzensiz Proteinler (IDP) & LLPS | Tam **Das–Pappu $\kappa$ / SCD** yük desenleme diyagramı, sticker–spacer valansı, Debye–Hückel tuz perdelemesi ve canlı 2B damlacık koalesansı | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/fazkondensat/) · [📂 Kod](https://github.com/sefayilmaz-bio/fazkondensat) |
+| **[FajKalkan](https://github.com/sefayilmaz-bio/fajkalkan)** | Mikrobiyal Genomik & CRISPR-Cas9 | **SpCas9 CFD / Seed** kesim puanlama, PAM kaçış & **Anti-CRISPR (`AcrIIA4`)**, çift spacer çoklu savunma ve 4-kompartmanlı RK4 ekoloji | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/fajkalkan/) · [📂 Kod](https://github.com/sefayilmaz-bio/fajkalkan) |
+| **[KodonKripto](https://github.com/sefayilmaz-bio/kodonkripto)** | Sentetik Biyoloji & DNA Depolama | Homopolimersiz (`maxRun = 1`) döngüsel 3'lü baz kodlayıcı, GC dengeleme, XOR parite çeşmesi ve **Illumina / Nanopore** hata kanalı | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/kodonkripto/) · [📂 Kod](https://github.com/sefayilmaz-bio/kodonkripto) |
+| **[YabancıGen](https://github.com/sefayilmaz-bio/yabancigen)** | Karşılaştırmalı Genomik & Evrim | Hizalamasız **256-mer TNF**, **Karlin $\rho^*_{XY}$** dinükleotid sapması, HGT genomik ada tespiti ve **0–200 My evrimsel uyum zaman makinesi** | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/yabancigen/) · [📂 Kod](https://github.com/sefayilmaz-bio/yabancigen) |
+| **[AMP-Tekerlek](https://github.com/sefayilmaz-bio/amptekerlek)** | Yapısal Peptit & Farmakoloji | **Eisenberg hidrofobik moment ($\mu H$)** helikal tekerlek, Boman indeksi, bakteriyel PG/CL vs. eritrosit hemoliz seçicilik optimizasyonu | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/amptekerlek/) · [📂 Kod](https://github.com/sefayilmaz-bio/amptekerlek) |
+| **[NonB-Radar](https://github.com/sefayilmaz-bio/nonbdna)** | Epigenomik & DNA Topolojisi | **G4Hunter** G-Quadruplex, **RLFS** R-Loop & GC-Skew, sol-elli **Z-DNA**, haçvari yapılar ve RNAPII süperhelikal gerilim ($\sigma$) | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/nonbdna/) · [📂 Kod](https://github.com/sefayilmaz-bio/nonbdna) |
 
 ---
 
-### 🛠️ Teknoloji ve Araçlar / Tech Stack
+### 🧪 Laboratuvar & Python Araçları / Wet-Lab & Python Tools
+
+| Proje / Project | Açıklama / Description | Teknoloji | Bağlantılar |
+| :--- | :--- | :--- | :--- |
+| **[Hemositometre Analizörü](https://github.com/sefayilmaz-bio/hemositometre-analizoru)** | Thoma ve Neubauer lamı için bilgisayarlı görü tabanlı otomatik hücre sayım ve konsantrasyon analizörü | `Python` `OpenCV` `Streamlit` | [🌐 Canlı Demo](https://hemositometre-sayim.streamlit.app/) · [📂 Kod](https://github.com/sefayilmaz-bio/hemositometre-analizoru) |
+| **[Sentral Dogma Aracı](https://github.com/sefayilmaz-bio/sentral-dogma-araci)** | DNA dizilimlerini transkripsiyon ve translasyon adımlarıyla RNA ve proteine çeviren temel biyoinformatik aracı | `Python` | [📂 Kod](https://github.com/sefayilmaz-bio/sentral-dogma-araci) |
+
+---
+
+### 🛠️ Teknoloji ve Yöntemler / Tech Stack & Domains
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/JavaScript_ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Canvas" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Bioinformatics-0E7C7B?style=flat-square" alt="Bioinformatics" />
+  <img src="https://img.shields.io/badge/Computational_Biophysics-0E7C7B?style=flat-square" alt="Computational Biophysics" />
   <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
 ---
 
-### 💡 İş Birliği / Collaboration
+### 💡 İş Birliği / Open Collaboration
 
-Biyoinformatik, hesaplamalı biyoloji veya açık kaynak bilimsel görselleştirme projeleri üzerine tartışmak ve birlikte üretmek için repo issue'ları üzerinden her zaman ulaşabilirsiniz.
+Biyoinformatik, hesaplamalı biyofizik, genomik veri görselleştirme veya açık kaynak bilimsel araç geliştirme konularında fikir alışverişi ve katkılar için depo issue'larından ulaşabilirsiniz.
