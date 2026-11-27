@@ -2,13 +2,13 @@
 
 # Merhaba, ben Sefa Yılmaz 👋
 
-**Biyoinformatik · Hesaplamalı Biyoloji · İnteraktif Bilimsel Web Stüdyoları**  
-*Bioinformatics · Computational Biology · Interactive Scientific Web Studios*
+**Biyoinformatik · Hesaplamalı Onkoloji & Biyofizik · İnteraktif Bilimsel Web Stüdyoları**  
+*Bioinformatics · Computational Oncology & Biophysics · Interactive Scientific Web Studios*
 
+[![Flagship Research](https://img.shields.io/badge/Amiral_Gemisi_Ara%C5%9Ft%C4%B1rma-KRAS_G12D_PDAC-B91C1C?style=for-the-badge)](https://github.com/sefayilmaz-bio/kras-g12d-pdac-discovery)
 [![Bioinformatics Suite](https://img.shields.io/badge/Canl%C4%B1_Uygulamalar-9_Biyoinformatik_Arac%C4%B1-0E7C7B?style=for-the-badge)](https://github.com/sefayilmaz-bio?tab=repositories)
 [![RiboTrafik](https://img.shields.io/badge/TASEP-RiboTrafik-1D4ED8?style=for-the-badge)](https://sefayilmaz-bio.github.io/ribotrafik/)
 [![SplaysVizör](https://img.shields.io/badge/RNA_Splays-SplaysViz%C3%B6r-BE123C?style=for-the-badge)](https://sefayilmaz-bio.github.io/splaysvizor/)
-[![FazKondensat](https://img.shields.io/badge/LLPS-FazKondensat-5B21B6?style=for-the-badge)](https://sefayilmaz-bio.github.io/fazkondensat/)
 
 </div>
 
@@ -16,18 +16,26 @@
 
 ### 🧬 Hakkımda / About Me
 
-Biyoinformatik, moleküler biyofizik, klinik transkriptomik ve laboratuvar görüntü analizi alanlarında **tarayıcıdan kurulumsuz çalıştırılabilen, gerçek biyofiziksel ve algoritmik motorlara sahip açık kaynaklı bilimsel web araçları** geliştiriyorum.
+Biyoinformatik, yapısal biyoloji, hesaplamalı onkoloji, klinik transkriptomik ve laboratuvar görüntü analizi alanlarında **gerçek deneysel verilere dayalı tekrarlanabilir Python keşif hatları** ve **tarayıcıdan kurulumsuz çalıştırılabilen bilimsel web stüdyoları** geliştiriyorum.
 
-I build open-source **bioinformatics tools**, **computational biophysics simulators**, and **clinical RNA / wet-lab workflows** — turning complex biological models into interactive, zero-install web instruments.
+I build reproducible **computational oncology & structural bioinformatics pipelines** and **zero-install interactive biophysical web instruments** — bridging real experimental data (PDB, ClinicalTrials.gov, PubChem, Europe PMC) with visual scientific discovery.
 
 ---
 
-### 🔬 İnteraktif Biyoinformatik Stüdyoları / Interactive Bioinformatics Suite
+### 🏆 Amiral Gemisi Hesaplamalı Araştırma / Flagship Computational Research
+
+| Proje / Project | Hedef & Kapsam / Target & Scope | Gerçek Veri & Yöntemler / Methods | Raporlar & Kod |
+| :--- | :--- | :--- | :--- |
+| **[KRAS G12D–PDAC Discovery](https://github.com/sefayilmaz-bio/kras-g12d-pdac-discovery)** | Pankreas kanseri (`PDAC`) için **`KRAS G12D`** yapısal cep biyofiziği, yapılmamış çalışma (*white-space*) analizi, 4 modalitede aday molekül taraması ve ıslak-lab doğrulama yol haritası | `5` deneysel PDB/cryo-EM (`7RPZ`, `7T47`, `6GJ8`, `8TBK`, `8QU8`), `103` canlı ClinicalTrials.gov v2 kaydı, `16` Europe PMC kesişimi, `18/19` canlı PubChem ADMET, `N=10.000` Monte Carlo olasılık motoru & `5` SVG figür | [🇹🇷 Türkçe Rapor](https://github.com/sefayilmaz-bio/kras-g12d-pdac-discovery/blob/main/reports/REPORT_TR.md) · [🇬🇧 English Dossier](https://github.com/sefayilmaz-bio/kras-g12d-pdac-discovery/blob/main/reports/REPORT_EN.md) · [📂 Kod](https://github.com/sefayilmaz-bio/kras-g12d-pdac-discovery) |
+
+---
+
+### 🔬 İnteraktif Biyoinformatik Web Stüdyoları / Interactive Bioinformatics Suite
 
 | Proje / Project | Bilimsel Alan / Domain | Temel Algoritma & Biyofizik | Canlı Demo & Kod |
 | :--- | :--- | :--- | :--- |
 | **[RiboTrafik](https://github.com/sefayilmaz-bio/ribotrafik)** | Translasyon Kinetiği & Ribo-Seq | Inhomogeneous **TASEP** (`L = 10`), dizom çarpışması (RQC), tünel `+Q`/PP sürtünmesi ve `+30 aa` katlanma penceresi optimizasyonu | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/ribotrafik/) · [📂 Kod](https://github.com/sefayilmaz-bio/ribotrafik) |
-| **[SplaysVizör](https://github.com/sefayilmaz-bio/splaysvizor)** | Klinik Transkriptomik & RNA Terapötikleri | 5'/3' **PWM + U1 $\Delta G$**, Branch Point, **ESE/ESS** splays kodu, kriptik ekzon/NMD analizi ve **18-nt ASO Mikroyürüyüş (Spinraza/Eteplirsen)** kurtarma tasarımcısı | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/splaysvizor/) · [📂 Kod](https://github.com/sefayilmaz-bio/splaysvizor) |
+| **[SplaysVizör](https://github.com/sefayilmaz-bio/splaysvizor)** | Klinik Transkriptomik & RNA Terapötikleri | 5'/3' **PWM + U1 $\Delta G$**, Branch Point, **ESE/ESS** splays kodu, kriptik ekzon/NMD analizi ve **18-nt ASO Mikroyürüyüş (Spinraza/Eteplirsen)** | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/splaysvizor/) · [📂 Kod](https://github.com/sefayilmaz-bio/splaysvizor) |
 | **[FazKondensat](https://github.com/sefayilmaz-bio/fazkondensat)** | Düzensiz Proteinler (IDP) & LLPS | Tam **Das–Pappu $\kappa$ / SCD** yük desenleme diyagramı, sticker–spacer valansı, Debye–Hückel tuz perdelemesi ve canlı 2B damlacık koalesansı | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/fazkondensat/) · [📂 Kod](https://github.com/sefayilmaz-bio/fazkondensat) |
 | **[FajKalkan](https://github.com/sefayilmaz-bio/fajkalkan)** | Mikrobiyal Genomik & CRISPR-Cas9 | **SpCas9 CFD / Seed** kesim puanlama, PAM kaçış & **Anti-CRISPR (`AcrIIA4`)**, çift spacer çoklu savunma ve 4-kompartmanlı RK4 ekoloji | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/fajkalkan/) · [📂 Kod](https://github.com/sefayilmaz-bio/fajkalkan) |
 | **[KodonKripto](https://github.com/sefayilmaz-bio/kodonkripto)** | Sentetik Biyoloji & DNA Depolama | Homopolimersiz (`maxRun = 1`) döngüsel 3'lü baz kodlayıcı, GC dengeleme, XOR parite çeşmesi ve **Illumina / Nanopore** hata kanalı | [🌐 Canlı Demo](https://sefayilmaz-bio.github.io/kodonkripto/) · [📂 Kod](https://github.com/sefayilmaz-bio/kodonkripto) |
@@ -50,18 +58,18 @@ I build open-source **bioinformatics tools**, **computational biophysics simulat
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy_%26_Pandas-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy & Pandas" />
   <img src="https://img.shields.io/badge/JavaScript_ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Canvas" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Computational_Biophysics-0E7C7B?style=flat-square" alt="Computational Biophysics" />
+  <img src="https://img.shields.io/badge/Structural_Bioinformatics-0F766E?style=flat-square" alt="Structural Bioinformatics" />
+  <img src="https://img.shields.io/badge/Computational_Oncology-B91C1C?style=flat-square" alt="Computational Oncology" />
   <img src="https://img.shields.io/badge/RNA_Therapeutics-BE123C?style=flat-square" alt="RNA Therapeutics" />
-  <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
 ---
 
 ### 💡 İş Birliği / Open Collaboration
 
-Biyoinformatik, hesaplamalı biyofizik, klinik RNA terapötikleri veya açık kaynak bilimsel görselleştirme konularında tartışmak ve birlikte üretmek için repo issue'larından ulaşabilirsiniz.
+Biyoinformatik, yapısal ilaç tasarımı, hesaplamalı onkoloji veya açık kaynak bilimsel görselleştirme üzerine fikir alışverişi ve katkılar için depo issue'larından ulaşabilirsiniz.
