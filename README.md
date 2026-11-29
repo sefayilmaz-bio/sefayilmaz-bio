@@ -41,6 +41,11 @@ Biyolojik mekanizmaları tarayıcıda adım adım gözlemlemek için hazırladı
 | **[YabancıGen](https://github.com/sefayilmaz-bio/yabancigen)** | Bakteri genomlarında GC% ve baz sıklığı farkıyla yatay gen transferi (HGT) tarayıcısı | [🌐 Aç](https://sefayilmaz-bio.github.io/yabancigen/) · [📂 Kod](https://github.com/sefayilmaz-bio/yabancigen) |
 | **[AMP-Tekerlek](https://github.com/sefayilmaz-bio/amptekerlek)** | Antimikrobiyal peptitler için helikal tekerlek çizimi ve temel özellik hesaplayıcısı | [🌐 Aç](https://sefayilmaz-bio.github.io/amptekerlek/) · [📂 Kod](https://github.com/sefayilmaz-bio/amptekerlek) |
 | **[NonB-Radar](https://github.com/sefayilmaz-bio/nonbdna)** | DNA dizilerinde G-Quadruplex, R-Loop ve Z-DNA motiflerini tarayan görselleştirici | [🌐 Aç](https://sefayilmaz-bio.github.io/nonbdna/) · [📂 Kod](https://github.com/sefayilmaz-bio/nonbdna) |
+| **[MitoSaat](https://github.com/sefayilmaz-bio/mitosaat)** | 16.569 bp insan mtDNA (`rCRS`) haritası, heteroplazmi eşiği, Wright–Fisher oosit darboğazı ve K2P moleküler saat simülatörü | [🌐 Aç](https://sefayilmaz-bio.github.io/mitosaat/) · [📂 Kod](https://github.com/sefayilmaz-bio/mitosaat) |
+| **[Antikorİz](https://github.com/sefayilmaz-bio/antikoriz)** | V(D)J rekombinasyonu, CDR3 repertuvar Hill çeşitliliği ve AID (`WRCY`/`DGYW`) somatik hipermutasyon tarayıcısı | [🌐 Aç](https://sefayilmaz-bio.github.io/antikoriz/) · [📂 Kod](https://github.com/sefayilmaz-bio/antikoriz) |
+| **[DirençHarita](https://github.com/sefayilmaz-bio/direncharita)** | 5-lokuslu (32 genotip, 120 yol) antibiyotik direnci uyum peyzajı, işaret epistazisi ve çapraz duyarlılık ilaç döngüsü simülatörü | [🌐 Aç](https://sefayilmaz-bio.github.io/direncharita/) · [📂 Kod](https://github.com/sefayilmaz-bio/direncharita) |
+| **[EpiSaat](https://github.com/sefayilmaz-bio/episaat)** | Gardiner-Garden / Takai-Jones CpG adası tarayıcısı, β↔M dönüştürücü ve Horvath epigenetik yaş dönüşüm modeli | [🌐 Aç](https://sefayilmaz-bio.github.io/episaat/) · [📂 Kod](https://github.com/sefayilmaz-bio/episaat) |
+| **[İlaçTaşıyıcı](https://github.com/sefayilmaz-bio/ilactasiyici)** | CYP2C19/CYP2D6/CYP2C9 yıldız-alel aktivite skoru, fenokonversiyon ve çoklu doz plazma kinetiği (RK4 ODE) simülatörü | [🌐 Aç](https://sefayilmaz-bio.github.io/ilactasiyici/) · [📂 Kod](https://github.com/sefayilmaz-bio/ilactasiyici) |
 
 ---
 
