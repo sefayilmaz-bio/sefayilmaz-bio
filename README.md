@@ -52,6 +52,7 @@ Biyolojik mekanizmaları tarayıcıda adım adım gözlemlemek için hazırladı
 | **[CRISPRScope](https://github.com/sefayilmaz-bio/crispr-grna-designer)** | SpCas9/SaCas9/Cas12a PAM tarama, Doench on-target skorlama, Hsu–Zhang MIT off-target paralog analizi ve klonlama oligo üreticisi | [🌐 Aç](https://sefayilmaz-bio.github.io/crispr-grna-designer/) · [📂 Kod](https://github.com/sefayilmaz-bio/crispr-grna-designer) |
 | **[ProtHydro](https://github.com/sefayilmaz-bio/protein-hydropathy-lab)** | Protein fizikokimyasal özellikleri (MW, pI, pH titrasyonu, ε₂₈₀, GRAVY) ve Kyte–Doolittle / Hopp–Woods / Eisenberg hidropati grafiği aracı | [🌐 Aç](https://sefayilmaz-bio.github.io/protein-hydropathy-lab/) · [📂 Kod](https://github.com/sefayilmaz-bio/protein-hydropathy-lab) |
 | **[AlignDot](https://github.com/sefayilmaz-bio/seq-align-dotplot)** | Gotoh afin boşluklu Needleman–Wunsch / Smith–Waterman DNA & BLOSUM62 hizalayıcı, ters-tamamlayıcı Dot Plot ve DP matris ısı haritası | [🌐 Aç](https://sefayilmaz-bio.github.io/seq-align-dotplot/) · [📂 Kod](https://github.com/sefayilmaz-bio/seq-align-dotplot) |
+| **[SurvLab](https://github.com/sefayilmaz-bio/biostat-survival-lab)** | Klinik biyoistatistik stüdyosu: Kaplan–Meier (Greenwood log-log %95 GA), Log-Rank testi, ROC/AUC (Hanley–McNeil) ve Schoenfeld örneklem gücü hesaplayıcısı | [🌐 Aç](https://sefayilmaz-bio.github.io/biostat-survival-lab/) · [📂 Kod](https://github.com/sefayilmaz-bio/biostat-survival-lab) |
 
 ---
 
