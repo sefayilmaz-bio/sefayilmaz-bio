@@ -61,6 +61,7 @@ Biyolojik mekanizmaları tarayıcıda adım adım gözlemlemek için hazırladı
 | **[SpektraYaprak](https://github.com/sefayilmaz-bio/plant-ndvi-spectrum)** | 400–2200 nm yaprak yansıma spektrumu ve NDVI / NDRE / EVI / NDWI multispektral bitki sağlık & stres teşhis aracı | [🌐 Aç](https://sefayilmaz-bio.github.io/plant-ndvi-spectrum/) · [📂 Kod](https://github.com/sefayilmaz-bio/plant-ndvi-spectrum) |
 | **[BesinReçete](https://github.com/sefayilmaz-bio/plant-nutrient-hydro)** | Hoagland ve Murashige–Skoog (MS) stokiyometrik besin çözeltisi, tank tartımı, EC / iyon dengesi ve eksiklik belirtisi rehberi | [🌐 Aç](https://sefayilmaz-bio.github.io/plant-nutrient-hydro/) · [📂 Kod](https://github.com/sefayilmaz-bio/plant-nutrient-hydro) |
 | **[FitoKimyaLab](https://github.com/sefayilmaz-bio/plant-secondary-metab)** | Bitki sekonder metabolit kütüphanesi ve DPPH antioksidan radikal süpürme deneyi için 2-parametreli Hill IC₅₀ regresyon analizörü | [🌐 Aç](https://sefayilmaz-bio.github.io/plant-secondary-metab/) · [📂 Kod](https://github.com/sefayilmaz-bio/plant-secondary-metab) |
+| **[FikirKöprüsü](https://github.com/sefayilmaz-bio/bio-gap-finder)** | Disiplinlerarası literatür boşluğu, OpenAlex/Europe PMC taraması, başarı olasılığı tahmini ve 4 adımlı eylem planı aracı (`© Tüm Hakları Saklıdır`) | [🌐 Aç](https://sefayilmaz-bio.github.io/bio-gap-finder/) · [📂 Kod](https://github.com/sefayilmaz-bio/bio-gap-finder) |
 
 ---
 
